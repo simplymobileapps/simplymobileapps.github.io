@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://simplymobileapps.github.io/Simply-Mobile-Apps/sitemap.xml
+Sitemap: https://simplymobileapps.github.io/sitemap.xml
