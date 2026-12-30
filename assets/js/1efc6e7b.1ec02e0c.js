@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunksimply_mobile_apps)?globalThis.webpackChunksimply_mobile_apps:globalThis.webpackChunksimply_mobile_apps=[]).push([[432],{3135(a){a.exports=JSON.parse('{"name":"simply-catalog","id":"default"}')}}]);

@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunksimply_mobile_apps)?globalThis.webpackChunksimply_mobile_apps:globalThis.webpackChunksimply_mobile_apps=[]).push([[235],{8552(s){s.exports=JSON.parse('{"name":"docusaurus-plugin-content-pages","id":"default"}')}}]);
